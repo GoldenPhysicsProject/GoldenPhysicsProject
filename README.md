@@ -4,7 +4,7 @@ I am an independent researcher in mathematical physics in Ontario, Canada, and I
 
 ## GPPVerify
 
-[GPPVerify](https://github.com/GoldenPhysicsProject/GPPVerify) is the Lean 4 and Mathlib formalization of the programme. It contains **1,696 modules and 13,281 kernel-checked theorems, with 0 sorries and 0 custom axioms**. The only axioms in the tree are Lean's three standard ones, propext, Classical.choice, and Quot.sound. Every merge to the main branch is gated on the full `lake build`, and steps that are still being built are named `open_` stubs in the tree, so the boundary of what is proved is itself part of the record. In November 2026 the full tree was recompiled and kernel-checked independently at the University of Waterloo, including an independent-kernel replay of 1,484,729 declarations.
+[GPPVerify](https://github.com/GoldenPhysicsProject/GPPVerify) is the Lean 4 and Mathlib formalization of the programme. It contains **1,696 modules and 13,281 kernel-checked theorems, with 0 sorries and 0 custom axioms**. The only axioms in the tree are Lean's three standard ones, propext, Classical.choice, and Quot.sound. Every merge to the main branch is gated on the full `lake build`, and steps that are still being built are named `open_` stubs in the tree, so the boundary of what is proved is itself part of the record. Alpöge's Lean proof of the Riemann Hypothesis, imported and used in the library, was independently kernel-checked at the University of Waterloo in November 2026, including an independent-kernel replay of 1,484,729 declarations of that release.
 
 If this work is useful to you, please star GPPVerify. A star helps other researchers find the library.
 
@@ -16,7 +16,7 @@ Celestial holography labels scattering states by conformal dimensions Δ, and it
 
 The work is therefore to build the d = 1 theory whole, theorem by theorem, and to show from inside that theory why s must be Δ. GPPVerify contains the packet Plancherel theorem, the celestial state space with its unitary dilation action, and the closing composition that a shadow isomorphism with reflection positivity implies Mathlib's `RiemannHypothesis`, proved as a theorem of the library. The identification of the celestial pairing with the arithmetic pairing is the equality called e_corr, and its exact form is being pinned down in the tree, including certified obstructions that have closed the constant-weight versions of the statement. Routes that fail are kept in the library as no-go theorems, marked for what they are, so that nobody has to rediscover them.
 
-The paper is *s = Δ*, at [doi:10.5281/zenodo.24673944](https://doi.org/10.5281/zenodo.24673944).
+The paper is *s = Δ*, at [doi:10.5281/zenodo.24673943](https://doi.org/10.5281/zenodo.24673943).
 
 ## Which Way Is Forward
 

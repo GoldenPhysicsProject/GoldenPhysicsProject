@@ -1,6 +1,6 @@
 # Daniel Toupin
 
-I am an independent researcher in mathematical physics in Ontario, Canada, and I am the founder of the Golden Physics Project. The Golden Physics Project is the research initiative. GP² is the company that backs it, and GP³, the Golden Physics Project Press, is its publishing arm. My work asks what the basic structures of physics and number theory actually are, and it answers that question by building the structures whole and checking them in Lean.
+I am a researcher in mathematical physics in Ontario, Canada, and I am the founder of the Golden Physics Project. The Golden Physics Project is the research initiative. GP² is the company that backs it, and GP³, the Golden Physics Project Press, is its publishing arm. My work asks what the basic structures of physics and number theory actually are, and it answers that question by building the structures whole and checking them in Lean.
 
 ## GPPVerify
 
